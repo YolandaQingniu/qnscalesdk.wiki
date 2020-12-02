@@ -36,7 +36,7 @@
 	```
 	
 ### Android Studio  本地依赖
-* 下载最新的[jar和so库](https://github.com/YolandaQingniu/qnscalesdk/releases/download/2.3.1/qnsdk-2.3.1-Android.zip)，导入下载的`jar和so库`
+* 下载最新的zip包[jar和so库](https://github.com/YolandaQingniu/qnscalesdk/releases)，导入下载的`jar和so库`
 * 在app moudle 下建立libs文件夹，将so库和jar包放入libs 文件夹内。
 *  在app moudle 的gradle文件中增加配置
 ```
