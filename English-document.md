@@ -36,7 +36,7 @@ If you are adapting to Androix, [please access the SDK adapted to Androidx](http
 	```
 	
 ### Android Studio  Local dependency
-* Download the latest [jar and so library](https://github.com/YolandaQingniu/qnscalesdk/releases/download/2.3.1/qnsdk-2.3.1-Android.zip), import the downloaded `jar and so library`
+* Download the latest zip[jar and so library](https://github.com/YolandaQingniu/qnscalesdk/releases), import the downloaded `jar and so library`
 * Create a libs folder under app moudle, and put the so library and jar package into the libs folder.
 *  Add configuration to the gradle file of app moudle
 ```
