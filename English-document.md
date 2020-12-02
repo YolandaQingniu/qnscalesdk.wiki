@@ -80,7 +80,7 @@ If you are adapting to Androix, [please access the SDK adapted to Androidx](http
 - If your project is multi-process, it is recommended to limit the SDK initialization to the main process
 
 ## common problem
-For specific usage, please refer to [API document](https://yolandaqingniu.github.io/) and `Demo`. The following are some common problems.
+For specific usage, please refer to [API document](https://yolandaqingniu.gitee.io/sdk-doc/) and `Demo`. The following are some common problems.
 
 1. Prompt initialization appid error
     + Check whether the initialization file and the used appid match
