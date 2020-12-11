@@ -25,6 +25,8 @@ If you are adapting to Androix, [please access the SDK adapted to Androidx](http
 		}
 	}
    ```
+### * Note: After upgrading from a lower version to version 2.3.6, the package name of the SDK has changed. You need to change com.yolanda.health.qnblesdk in the package name to com.qn.device
+
 * Add dependency in **build.gradle** in the root directory of your module
 	```
 	<!--The version number here, 2.3.2 can be specified as any release version-->
