@@ -25,15 +25,20 @@
 		}
 	}
    ```
+
+### **注意：从低版本升级到2.3.6版本后，SDK的包名有变化，需要将包名中的com.yolanda.health.qnblesdk 改为 com.qn.device**
+
 * 在你的module的根目录下的**build.gradle**添加依赖
 	```
-	<!--这里的版本号，2.3.2可以指定为任意release版本-->
-	<!--如果希望一直使用最新版本可以替换 2.3.2 master-SNAPSHOT -->
+	<!--这里的版本号，2.3.6可以指定为任意release版本-->
+	<!--如果希望一直使用最新版本可以替换 2.3.6 master-SNAPSHOT -->
 	dependencies {
 	        ...
-	        compile 'com.github.YolandaQingniu:qnscalesdk:2.3.2'
+	        compile 'com.github.YolandaQingniu:qnscalesdk:2.3.6'
 	}
 	```
+
+
 	
 ### Android Studio  本地依赖
 * 下载最新的zip包[jar和so库](https://github.com/YolandaQingniu/qnscalesdk/releases)，导入下载的`jar和so库`
