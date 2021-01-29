@@ -29,11 +29,11 @@ If you are adapting to Androix, [please access the SDK adapted to Androidx](http
 
 * Add dependency in **build.gradle** in the root directory of your module
 	```
-	<!--The version number here, 2.3.8 can be specified as any release version-->
-	<!--If you want to always use the latest version, you can replace 2.3.8 master-SNAPSHOT -->
+	<!--The version number here, 2.3.10 can be specified as any release version-->
+	<!--If you want to always use the latest version, you can replace 2.3.10 master-SNAPSHOT -->
 	dependencies {
 	        ...
-	        compile 'com.github.YolandaQingniu:qnscalesdk:2.3.8'
+	        compile 'com.github.YolandaQingniu:qnscalesdk:2.3.10'
 	}
 	```
 	
