@@ -30,11 +30,11 @@
 
 * 在你的module的根目录下的**build.gradle**添加依赖
 	```
-	<!--这里的版本号，2.3.8可以指定为任意release版本-->
-	<!--如果希望一直使用最新版本可以替换 2.3.8 master-SNAPSHOT -->
+	<!--这里的版本号，2.3.10可以指定为任意release版本-->
+	<!--如果希望一直使用最新版本可以替换 2.3.10 master-SNAPSHOT -->
 	dependencies {
 	        ...
-	        compile 'com.github.YolandaQingniu:qnscalesdk:2.3.8'
+	        compile 'com.github.YolandaQingniu:qnscalesdk:2.3.10'
 	}
 	```
 
